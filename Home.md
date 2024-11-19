@@ -2,6 +2,9 @@ Welcome to the frc2024-scratchpad wiki!
 
 
 #[[What Is “Command-Based” Programming?]]
+
+#[[CommandScheduler]]
+
 #[[EventBased Programming with EventLoop]]
 #[[State Machine]]
 	#[[PID Control]]
